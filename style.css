@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+}
+
+.sky {
+    width: 100%;
+    height: 100vh;
+    background: #87CEEB;
+    position: relative;
+}
+
+.sun {
+    width: 100px;
+    height: 100px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+    top: 50px;
+    right: 100px;
+}
+
+.cloud {
+    background: white;
+    position: absolute;
+    border-radius: 30px;
+}
+
+.cloud1 {
+    width: 120px;
+    height: 40px;
+    top: 70px;
+    left: 100px;
+}
+
+.cloud2 {
+    width: 150px;
+    height: 45px;
+    top: 120px;
+    left: 400px;
+}
+
+.road {
+    width: 100%;
+    height: 120px;
+    background: #444;
+    position: absolute;
+    bottom: 0;
+}
+
+.line {
+    width: 100%;
+    height: 5px;
+    background: white;
+    position: absolute;
+    top: 50%;
+}
+
+.car {
+    width: 180px;
+    height: 70px;
+    position: absolute;
+    bottom: 120px;
+    left: -200px;
+
+    animation-name: drive;
+    animation-duration: 6s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+.body {
+    width: 160px;
+    height: 40px;
+    background: red;
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+    border-radius: 8px;
+}
+
+.roof {
+    width: 90px;
+    height: 30px;
+    background: darkred;
+    position: absolute;
+    bottom: 40px;
+    left: 35px;
+    border-radius: 15px 15px 0 0;
+}
+
+.window {
+    width: 45px;
+    height: 20px;
+    background: lightblue;
+    position: absolute;
+    bottom: 45px;
+    left: 50px;
+    border: 2px solid black;
+}
+
+.wheel {
+    width: 35px;
+    height: 35px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -12px;
+}
+
+.wheel1 {
+    left: 20px;
+}
+
+.wheel2 {
+    right: 20px;
+}
+
+.light {
+    width: 12px;
+    height: 10px;
+    background: yellow;
+    position: absolute;
+    bottom: 12px;
+    right: 5px;
+}
+
+@keyframes drive {
+    0% {
+        left: -200px;
+        transform: translateY(0);
+    }
+
+    25% {
+        left: 20%;
+        transform: translateY(-20px) rotate(-3deg);
+    }
+
+    50% {
+        left: 45%;
+        transform: translateY(5px) rotate(2deg);
+    }
+
+    75% {
+        left: 70%;
+        transform: translateY(-10px) rotate(-1deg);
+    }
+
+    100% {
+        left: calc(100% - 200px);
+        transform: translateY(0) rotate(0deg);
+    }
+}
